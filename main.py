@@ -7,9 +7,8 @@ import torch
 from pypdf import PdfReader
 from diffusers import StableDiffusionPipeline
 
-# ⚠️ Ungakitta 'ollama list'-la irukura exact model names-ah inga set pannunga
-EMBEDDING_MODEL = "nomic-embed-text:latest"
-LLM_MODEL = "Llama-3.2-1B-Instruct-GGUF:latest"
+language_model = "hf.co/bartowski/Llama-3.2-1B-Instruct-GGUF:latest"
+embeddings_model = "hf.co/CompendiumLabs/bge-base-en-v1.5-gguf:latest"
 SD_MODEL_ID = "runwayml/stable-diffusion-v1-5"
 
 DOCS_FOLDER = "docs"
